@@ -1,0 +1,9 @@
+# requirements.txt
+pandas
+numpy
+scikit-learn
+tensorflow
+keras-tuner
+xgboost
+lightgbm
+imbalanced-learn
